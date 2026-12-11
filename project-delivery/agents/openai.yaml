@@ -1,0 +1,4 @@
+interface:
+  display_name: "项目开发与交付"
+  short_description: "项目开发、迭代升级与功能增改；统筹技术栈、界面设计、实施和验收归账"
+  default_prompt: "使用 $project-delivery 完成项目开发交付，确认技术栈，UI稿直接还原、RP原型先产出可查看的视觉设计，再实施并验收归账。"
